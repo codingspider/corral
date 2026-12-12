@@ -39,6 +39,7 @@ Corral updates itself: when a new version is released, the app offers to install
 |---|---|
 | **Sites** | Park a folder and every project inside becomes `project.test`. Link single folders, subdomains, 19 framework drivers (Laravel, WordPress, Symfony, Statamic, Drupal, Magento…) |
 | **HTTPS** | One-click trusted local HTTPS, wildcard certificates, reverse proxies for Vite and friends |
+| **Dashboard** | Every service Corral runs (nginx, PHP, mail, databases, queue workers) on one screen, with Start, Stop and Restart |
 | **PHP** | PHP 7.4 – 8.5, global version or per-site, `php` / `composer` shims, php.ini editor |
 | **Node** | Any Node.js version, per-site or from `.nvmrc` |
 | **Databases & services** | MySQL, MariaDB, PostgreSQL, Redis, MongoDB, Meilisearch, MinIO, Laravel Reverb. Several versions side by side, one-click `.env` wiring |
